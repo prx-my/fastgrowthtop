@@ -10,7 +10,7 @@ export function CtaBand({ site }: { site: TradeSite }) {
         <p>{site.cta.body}</p>
         <div className="btns">
           <a className="btn btn-primary" href={`tel:${site.phone.tel}`} aria-label={`Call ${site.phone.display}, ${site.name}`}>Call {site.phone.display}</a>
-          <a className="btn btn-ghost" href="#request">Request service</a>
+          <a className="btn btn-ghost" href="#request">{site.ctaLabel ?? "Request service"}</a>
         </div>
       </div>
     </section>
@@ -29,7 +29,7 @@ export function SiteFooter({ site }: { site: TradeSite }) {
               {site.name}<br />
               {site.address.map((l) => <span key={l}>{l}<br /></span>)}
               <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a><br />
-              <a href={`mailto:${site.email}`}>{site.email}</a>
+              {site.email && <a href={`mailto:${site.email}`}>{site.email}</a>}
             </address>
           </div>
           <div>

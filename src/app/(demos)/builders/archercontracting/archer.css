@@ -1,0 +1,61 @@
+/* Archer Contracting concept: his taupe, dark brown and charcoal, Raleway headings and his own project photos, on top of the shared trade styles. */
+.archer{
+  --red:#9A8A78;--red-dark:#B3A89A;--navy:#3B352D;--blue:#3B352D;--ink:#1F1B17;--muted:#575047;
+  --linen:#EFEAE3;--tint:#F6F3EF;--line:#DDD6CC;--on-navy:#D9D1C6;
+  --serif:var(--font-raleway),"Helvetica Neue",Arial,sans-serif;
+  --pin:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z' fill='%236B5E4E'/%3E%3Ccircle cx='12' cy='10' r='2.6' fill='white'/%3E%3C/svg%3E");
+  --check:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%233B352D'/%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.archer h1{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;font-size:clamp(38px,5vw,62px);line-height:1.05}
+/* his live site sets section titles in wide, tracked capitals */
+.archer h2{font-family:var(--serif);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:clamp(24px,2.6vw,34px);line-height:1.15}
+.archer .form h2{letter-spacing:.06em;font-size:24px}
+.archer .site-footer h2{font:600 12px/1.2 var(--font);letter-spacing:.2em}
+.archer .foot-logo{background:none;padding:0}
+.archer .proof-head h2{max-width:none}
+.archer .step-num{color:#6B5E4E}
+.archer .cta h2{font-size:clamp(28px,3.4vw,44px);letter-spacing:.08em}
+.archer .btn-primary{color:var(--ink)}
+.archer .btn-primary:hover{box-shadow:0 12px 24px -12px rgba(59,53,45,.6)}
+.archer .note,.archer .site-header{background:var(--navy);border-color:transparent}
+.archer .site-header a,.archer .header-phone .small{color:var(--white)}
+.archer .site-header .header-phone .small{color:var(--on-navy)}
+.archer .site-header .btn-primary{color:var(--ink)}
+.archer .logo{height:28px}
+.archer .btn-header{white-space:nowrap;padding:0 14px}
+.archer .ph{outline-color:#8A5A2B}
+.archer .dark .ph{outline-color:#E8C9A0}
+
+/* hero: his lake-home photo under a dark brown wash so white text clears contrast */
+.ah-hero{position:relative;isolation:isolate;overflow:hidden;padding-bottom:var(--s-8)}
+.archer .hero.dark{background:var(--navy)}
+.ah-photo{object-fit:cover;z-index:-2}
+.ah-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(31,27,23,.88) 0%,rgba(31,27,23,.7) 50%,rgba(31,27,23,.35) 100%)}
+.ah-hero .lead{color:var(--on-navy);margin-bottom:var(--s-6)}
+.ah-trust{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-5);color:var(--on-navy)}
+.ah-trust li{position:relative;padding-left:14px}
+.ah-trust li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;background:var(--red)}
+
+/* services: one photo card per service */
+.ah-cards{display:grid;gap:var(--s-6) var(--s-5)}
+.ah-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:4px;margin-bottom:var(--s-4)}
+.ah-card h3{font:700 21px/1.25 var(--serif);margin-bottom:var(--s-2)}
+.ah-card li+li{margin-top:2px}
+
+/* testimonials from his own site */
+.ah-quotes{display:grid;gap:var(--s-6)}
+.ah-quotes figure{border-top:2px solid var(--navy);padding-top:var(--s-5)}
+.ah-quotes blockquote p{font:500 20px/1.5 var(--serif);margin-bottom:var(--s-4)}
+.ah-quotes figcaption{color:var(--muted)}
+.archer .creds{margin-top:var(--s-8)}
+.archer .shot img{aspect-ratio:4/3}
+.archer .towns li{border:1px solid var(--line);box-shadow:none}
+.archer .area-call{border-color:var(--line)}
+
+@media (min-width:640px){.ah-cards{grid-template-columns:1fr 1fr}}
+@media (min-width:1024px){
+  .ah-cards{grid-template-columns:repeat(3,1fr)}
+  .ah-quotes{grid-template-columns:repeat(3,1fr);gap:var(--s-7)}
+  .archer .logo{height:42px}
+  .ah-hero{padding:var(--s-9) 0}
+}

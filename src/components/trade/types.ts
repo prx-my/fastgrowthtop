@@ -9,12 +9,15 @@ export type TradeSite = {
   name: string;
   logo: Img;
   phone: Phone;
-  email: string;
+  email?: string;
   address: string[];
   bookingUrl?: string;
+  /** Label for the buttons that jump to the request form; defaults to "Request service". */
+  ctaLabel?: string;
   /** Brand colours; anything left out keeps the stylesheet default. */
   theme?: { accent?: string; accentDark?: string; navy?: string };
-  rating: { score: string; count: number; url: string };
+  /** ReactNode so a mockup can show a placeholder instead of an unverified number. */
+  rating: { score: ReactNode; count: ReactNode; url: string };
   nav: NavLink[];
   hero: { title: ReactNode; lead: string; note: string };
   form: { title: string; sub: string; services: string[] };
