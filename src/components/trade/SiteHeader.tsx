@@ -18,7 +18,7 @@ export function SiteHeader({ site }: { site: TradeSite }) {
           <span className="small">Call or text</span>
           <a href={`tel:${site.phone.tel}`} aria-label={callLabel}>{site.phone.display}</a>
         </div>
-        <a className="btn btn-primary btn-callnow" href="#request">Request service</a>
+        <a className="btn btn-primary btn-callnow" href="#request">{site.ctaLabel ?? "Request service"}</a>
         <a className="btn btn-primary btn-header" href={`tel:${site.phone.tel}`} aria-label={callLabel}>Call {site.phone.display}</a>
       </div>
     </header>

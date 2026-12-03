@@ -15,7 +15,7 @@ export function HowItWorks({ site }: { site: TradeSite }) {
             </li>
           ))}
         </ol>
-        <a className="btn btn-ghost" href="#request">Request service</a>
+        <a className="btn btn-ghost" href="#request">{site.ctaLabel ?? "Request service"}</a>
       </div>
       {/* plain img: an SVG is drawn once as an image instead of hundreds of live DOM shapes */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
