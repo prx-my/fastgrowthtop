@@ -14,7 +14,7 @@ import "./archer.css";
 // Raleway is the Google font on his live site; his Lulo Clean headings are a Wix-only face
 const raleway = Raleway({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-raleway", display: "swap" });
 
-const img = (f: string) => `/builders/archercontracting/img/${f}`;
+const img = (f: string) => `/contractors/archer/img/${f}`;
 const servicePhoto: Record<string, { src: string; alt: string }> = {
   "new-homes": { src: img("new-home-craftsman.webp"), alt: "Rustic craftsman home built by Archer Contracting" },
   remodeling: { src: img("kitchen-lakeview.webp"), alt: "Remodeled kitchen with tall windows and a lake view" },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   title: "Archer Contracting homepage concept | Schrader Web Solutions",
   description: "Concept mockup of a new homepage for Archer Contracting, Traverse City. Not the live site.",
   robots: { index: false, follow: false },
-  icons: { icon: "/builders/archercontracting/img/icon.png" },
+  icons: { icon: "/contractors/archer/img/icon.png" },
 };
 
 /** Full-bleed photo of his own lake-home project, headline and buttons on the left, project form on the right. */
