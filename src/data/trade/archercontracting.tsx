@@ -4,7 +4,7 @@ import type { TradeSite } from "@/components/trade/types";
 // Concept mockup. Business details, services, photos and testimonials from archercontracting.com (home, gallery,
 // testimonials pages), 4 Dec 2026. Hours are from the Birdeye and Nextdoor listings, not his site.
 // Anything not verified (Google rating, towns served, insurance work, licence) is a .ph placeholder.
-const img = (f: string) => `/builders/archercontracting/img/${f}`;
+const img = (f: string) => `/contractors/archer/img/${f}`;
 const phone = { display: "(231) 932-6736", tel: "+12319326736" };
 const ph = (t: string) => <span className="ph">{t}</span>;
 
