@@ -257,3 +257,18 @@ html{scroll-behavior:smooth}
 }
 @keyframes lift{to{opacity:1}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after,*::details-content{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* hamburger menu (only when a site sets `menu`): phones and tablets */
+.mnav summary{list-style:none;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border-radius:4px;color:var(--ink)}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav-icon,.mnav-icon::before,.mnav-icon::after{display:block;width:22px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,background-color .2s}
+.mnav-icon{position:relative}
+.mnav-icon::before,.mnav-icon::after{content:"";position:absolute;left:0}
+.mnav-icon::before{top:-7px}
+.mnav-icon::after{top:7px}
+.mnav[open] .mnav-icon{background:transparent}
+.mnav[open] .mnav-icon::before{transform:translateY(7px) rotate(45deg)}
+.mnav[open] .mnav-icon::after{transform:translateY(-7px) rotate(-45deg)}
+.mnav nav{position:absolute;left:0;right:0;top:100%;max-height:calc(100vh - 100px);overflow-y:auto;padding:var(--s-2) 20px var(--s-5);background:var(--white);border-top:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(11,31,58,.4)}
+.mnav a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--line);font-weight:600;text-decoration:none}
+.site-header .btn-header{margin-left:auto}
+@media (min-width:1024px){.mnav{display:none}}

@@ -36,26 +36,55 @@
 .ah-trust li{position:relative;padding-left:14px}
 .ah-trust li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;background:var(--red)}
 
+/* project form as frosted glass over the hero photo, in the spirit of the TJ Waterfront form */
+.archer .ah-hero .form{background:rgba(31,27,23,.48);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.24);color:var(--white);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.archer .ah-hero .form h2,.archer .ah-hero .form label{color:var(--white)}
+.archer .ah-hero .form .muted{color:var(--on-navy)}
+.archer .ah-hero .form input,.archer .ah-hero .form select{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:var(--white)}
+.archer .ah-hero .form input:hover,.archer .ah-hero .form select:hover{border-color:var(--white)}
+.archer .ah-hero .form option{color:var(--ink)}
+
+/* hamburger menu on his dark header; the call button drops the number on narrow phones (the label keeps it) */
+.archer .mnav summary{color:var(--white)}
+.archer .mnav nav{background:var(--navy);border-top-color:rgba(255,255,255,.15)}
+.archer .mnav a{border-bottom-color:rgba(255,255,255,.12)}
+@media (max-width:429px){.archer .hdr-num{display:none}}
+
 /* services: one photo card per service */
 .ah-cards{display:grid;gap:var(--s-6) var(--s-5)}
 .ah-card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:4px;margin-bottom:var(--s-4)}
 .ah-card h3{font:700 21px/1.25 var(--serif);margin-bottom:var(--s-2)}
 .ah-card li+li{margin-top:2px}
 
-/* testimonials from his own site */
-.ah-quotes{display:grid;gap:var(--s-6)}
-.ah-quotes figure{border-top:2px solid var(--navy);padding-top:var(--s-5)}
-.ah-quotes blockquote p{font:500 20px/1.5 var(--serif);margin-bottom:var(--s-4)}
-.ah-quotes figcaption{color:var(--muted)}
+/* Google reviews */
+.ah-score{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3) var(--s-5)}
+.ah-stars{color:#B7791F;letter-spacing:2px}
+.ah-reviews{display:grid;gap:var(--s-4)}
+.ah-review{display:flex;flex-direction:column;gap:var(--s-3);background:var(--white);border:1px solid var(--line);border-radius:8px;padding:var(--s-5)}
+.ah-review figcaption{display:flex;align-items:center;gap:var(--s-3)}
+.ah-review figcaption svg{flex:none;margin-left:auto}
+.ah-review strong{display:block;line-height:1.3}
+.ah-review blockquote p{font-size:16px;line-height:1.6}
+
+/* logos from the foot of his live site */
+.archer .ah-partners-band{padding:var(--s-8) 0;border-top:1px solid var(--line)}
+.archer .ah-partners-title{text-align:center;font-size:18px;letter-spacing:.2em;margin-bottom:var(--s-6)}
+.ah-partners{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:var(--s-6) var(--s-8)}
+.ah-partners li{display:flex;flex-direction:column;align-items:center;gap:var(--s-2)}
+.ah-partners a{display:block;padding:var(--s-2)}
+.ah-partners img{height:72px;width:auto;max-width:260px;object-fit:contain}
+
+/* agency credit under his footer */
+.archer .ah-credit{padding-bottom:var(--s-5);font-size:14px;color:var(--on-navy)}
 .archer .creds{margin-top:var(--s-8)}
 .archer .shot img{aspect-ratio:4/3}
 .archer .towns li{border:1px solid var(--line);box-shadow:none}
 .archer .area-call{border-color:var(--line)}
 
-@media (min-width:640px){.ah-cards{grid-template-columns:1fr 1fr}}
+@media (min-width:640px){.ah-cards,.ah-reviews{grid-template-columns:1fr 1fr}}
 @media (min-width:1024px){
   .ah-cards{grid-template-columns:repeat(3,1fr)}
-  .ah-quotes{grid-template-columns:repeat(3,1fr);gap:var(--s-7)}
+  .ah-reviews{grid-template-columns:repeat(3,1fr)}
   .archer .logo{height:42px}
   .ah-hero{padding:var(--s-9) 0}
 }

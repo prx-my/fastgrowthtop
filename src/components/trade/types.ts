@@ -19,6 +19,8 @@ export type TradeSite = {
   /** ReactNode so a mockup can show a placeholder instead of an unverified number. */
   rating: { score: ReactNode; count: ReactNode; url: string };
   nav: NavLink[];
+  /** Pages listed in the phone and tablet hamburger menu; no menu is shown when this is left out. */
+  menu?: NavLink[];
   hero: { title: ReactNode; lead: string; note: string };
   form: { title: string; sub: string; services: string[] };
   how: { title: string; lead: string; steps: { title: string; body: ReactNode }[]; image: Img };

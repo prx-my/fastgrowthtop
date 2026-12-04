@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { MobileMenu } from "./MobileMenu";
 import type { TradeSite } from "./types";
 
 export function SiteHeader({ site }: { site: TradeSite }) {
@@ -19,7 +20,8 @@ export function SiteHeader({ site }: { site: TradeSite }) {
           <a href={`tel:${site.phone.tel}`} aria-label={callLabel}>{site.phone.display}</a>
         </div>
         <a className="btn btn-primary btn-callnow" href="#request">{site.ctaLabel ?? "Request service"}</a>
-        <a className="btn btn-primary btn-header" href={`tel:${site.phone.tel}`} aria-label={callLabel}>Call {site.phone.display}</a>
+        <a className="btn btn-primary btn-header" href={`tel:${site.phone.tel}`} aria-label={callLabel}>Call <span className="hdr-num">{site.phone.display}</span></a>
+        {site.menu && <MobileMenu links={site.menu} />}
       </div>
     </header>
   );
